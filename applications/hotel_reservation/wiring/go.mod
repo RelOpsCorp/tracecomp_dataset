@@ -2,6 +2,8 @@ module github.com/RelOpsCorp/tracecomp_dataset/applications/hotel_reservation/wi
 
 go 1.22.1
 
+require github.com/RelOpsCorp/tracecomp_dataset/applications/hotel_reservation/workloadgen v0.0.0
+
 require (
 	github.com/blueprint-uservices/blueprint/blueprint v0.0.0-20260123095431-725863e3b8fa
 	github.com/blueprint-uservices/blueprint/examples/dsb_hotel/workflow v0.0.0-20260123095431-725863e3b8fa
@@ -9,7 +11,7 @@ require (
 )
 
 require (
-	github.com/blueprint-uservices/blueprint/runtime v0.0.0-20240619221802-d064c5861c1e // indirect
+	github.com/blueprint-uservices/blueprint/runtime v0.0.0-20260123095431-725863e3b8fa // indirect
 	github.com/bradfitz/gomemcache v0.0.0-20230905024940-24af94b03874 // indirect
 	github.com/go-logr/logr v1.4.1 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
@@ -18,6 +20,7 @@ require (
 	github.com/klauspost/compress v1.17.8 // indirect
 	github.com/montanaflynn/stats v0.7.1 // indirect
 	github.com/otiai10/copy v1.14.0 // indirect
+	github.com/pkg/errors v0.9.1 // indirect
 	github.com/xdg-go/pbkdf2 v1.0.0 // indirect
 	github.com/xdg-go/scram v1.1.2 // indirect
 	github.com/xdg-go/stringprep v1.0.4 // indirect
@@ -38,4 +41,7 @@ require (
 	golang.org/x/sys v0.19.0 // indirect
 	golang.org/x/text v0.14.0 // indirect
 	golang.org/x/tools v0.20.0 // indirect
+	gonum.org/v1/gonum v0.15.1 // indirect
 )
+
+replace github.com/RelOpsCorp/tracecomp_dataset/applications/hotel_reservation/workloadgen => ../workloadgen
