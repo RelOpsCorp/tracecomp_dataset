@@ -41,10 +41,10 @@ func define_workflow(spec wiring.WiringSpec) ([]string, string, string) {
 	recomd_service := workflow.Service[hr.RecommendationService](spec, "recomd_service", recommendations_db)
 	services = append(services, recomd_service)
 
-	reserv_service := workflow.Service[hr.RecommendationService](spec, "reserv_service", reserv_cache, reserv_db)
+	reserv_service := workflow.Service[hr.ReservationService](spec, "reserv_service", reserv_cache, reserv_db)
 	services = append(services, reserv_service)
 
-	geo_service := workflow.Service[hr.RecommendationService](spec, "geo_service", geo_db)
+	geo_service := workflow.Service[hr.GeoService](spec, "geo_service", geo_db)
 	services = append(services, geo_service)
 
 	rate_service := workflow.Service[hr.RateService](spec, "rate_service", rate_cache, rate_db)
