@@ -3,8 +3,8 @@ module github.com/RelOpsCorp/tracecomp_dataset/tracemodifier
 go 1.22.1
 
 require (
-	github.com/blueprint-uservices/blueprint/blueprint v0.0.0-20260314172942-77bfbde575a7
-	github.com/blueprint-uservices/blueprint/plugins v0.0.0-20260314172942-77bfbde575a7
+	github.com/blueprint-uservices/blueprint/blueprint v0.0.0-20260525074341-f05627621483
+	github.com/blueprint-uservices/blueprint/plugins v0.0.0-20260525074341-f05627621483
 )
 
 require (

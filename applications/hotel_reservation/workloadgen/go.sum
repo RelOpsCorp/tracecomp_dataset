@@ -1,7 +1,7 @@
 github.com/blueprint-uservices/blueprint/examples/dsb_hotel/workflow v0.0.0-20260123095431-725863e3b8fa h1:ihcc+v6kKXpVN2STSFvvwqVwqEKX/GMBfegQKv8U7ro=
 github.com/blueprint-uservices/blueprint/examples/dsb_hotel/workflow v0.0.0-20260123095431-725863e3b8fa/go.mod h1:1bY1C3jC3fFR+fPLGKeuQ7Tn09dLF34Qy6FhggHQBtI=
-github.com/blueprint-uservices/blueprint/runtime v0.0.0-20260123095431-725863e3b8fa h1:AVZXeH3wON3T5c4tvAqvfCFHfhoxC+NksyTXIBdeA+c=
-github.com/blueprint-uservices/blueprint/runtime v0.0.0-20260123095431-725863e3b8fa/go.mod h1:ffx3ZBihZJnGOxF+2+bJ8YQjFQwgCrcuSKZ6tu0beWU=
+github.com/blueprint-uservices/blueprint/runtime v0.0.0-20260525074341-f05627621483 h1:Gh3kH2B95EIx0AtlYsAKyuDg6PSu5L8TjcdbyV5J9zQ=
+github.com/blueprint-uservices/blueprint/runtime v0.0.0-20260525074341-f05627621483/go.mod h1:ffx3ZBihZJnGOxF+2+bJ8YQjFQwgCrcuSKZ6tu0beWU=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/go-logr/logr v1.4.1 h1:pKouT5E8xu9zeFC39JXRDukb6JFQPXM5p5I91188VAQ=

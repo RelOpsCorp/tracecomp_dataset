@@ -7,11 +7,11 @@ require github.com/RelOpsCorp/tracecomp_dataset/applications/hotel_reservation/w
 require (
 	github.com/blueprint-uservices/blueprint/blueprint v0.0.0-20260123095431-725863e3b8fa
 	github.com/blueprint-uservices/blueprint/examples/dsb_hotel/workflow v0.0.0-20260123095431-725863e3b8fa
-	github.com/blueprint-uservices/blueprint/plugins v0.0.0-20260123095431-725863e3b8fa
+	github.com/blueprint-uservices/blueprint/plugins v0.0.0-20260525074341-f05627621483
 )
 
 require (
-	github.com/blueprint-uservices/blueprint/runtime v0.0.0-20260123095431-725863e3b8fa // indirect
+	github.com/blueprint-uservices/blueprint/runtime v0.0.0-20260525074341-f05627621483 // indirect
 	github.com/bradfitz/gomemcache v0.0.0-20230905024940-24af94b03874 // indirect
 	github.com/go-logr/logr v1.4.1 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect

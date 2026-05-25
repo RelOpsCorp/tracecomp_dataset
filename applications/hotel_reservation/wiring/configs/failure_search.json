@@ -1,0 +1,9 @@
+{
+    "targets": [
+        {
+            "name": "search_service",
+            "mtype": "prob_fail",
+            "prob_fail": 90
+        }
+    ]
+}

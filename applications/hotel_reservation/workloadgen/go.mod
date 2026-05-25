@@ -4,7 +4,7 @@ go 1.22.1
 
 require (
 	github.com/blueprint-uservices/blueprint/examples/dsb_hotel/workflow v0.0.0-20260123095431-725863e3b8fa
-	github.com/blueprint-uservices/blueprint/runtime v0.0.0-20260123095431-725863e3b8fa
+	github.com/blueprint-uservices/blueprint/runtime v0.0.0-20260525074341-f05627621483
 )
 
 require (

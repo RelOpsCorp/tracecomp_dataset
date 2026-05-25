@@ -11,5 +11,6 @@ func main() {
 		name,
 		specs.Original,
 		specs.Modify,
+		specs.NoTrace,
 	)
 }

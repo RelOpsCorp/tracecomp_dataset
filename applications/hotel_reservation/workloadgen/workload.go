@@ -14,6 +14,11 @@ var outfile = flag.String("outfile", "stats.csv", "Outfile where individual requ
 var duration = flag.String("duration", "1m", "Duration for which the workload should be run")
 var tput = flag.Int64("tput", 1000, "Desired throughput")
 
+var search = flag.Int("search", 60, "Proportion of requests that are for Search API")
+var recommend = flag.Int("recommend", 38, "Proportion of requests that are for Recommend API")
+var user = flag.Int("user", 1, "Proportion of requests that are for User API")
+var reserve = flag.Int("reserver", 1, "Proportion of requests that are for Reserve API")
+
 type ComplexWorkload interface {
 	ImplementsComplexWorkload(ctx context.Context) error
 }
@@ -83,10 +88,10 @@ func (w *complexWldGen) RunReservationHandler(ctx context.Context) workload.Stat
 func (w *complexWldGen) Run(ctx context.Context) error {
 	wrk := workload.NewWorkload()
 	// Configure the workload with the client side generators for the various APIs and their respective proportions
-	wrk.AddAPI("SearchHandler", w.RunSearchHandler, 60)
-	wrk.AddAPI("RecommendHandler", w.RunRecommendHandler, 38)
-	wrk.AddAPI("UserHandler", w.RunUserHandler, 1)
-	wrk.AddAPI("ReservationHandler", w.RunReservationHandler, 1)
+	wrk.AddAPI("SearchHandler", w.RunSearchHandler, *search)
+	wrk.AddAPI("RecommendHandler", w.RunRecommendHandler, *recommend)
+	wrk.AddAPI("UserHandler", w.RunUserHandler, *user)
+	wrk.AddAPI("ReservationHandler", w.RunReservationHandler, *reserve)
 	// Initialize the engine
 	engine, err := workload.NewEngine(*outfile, *tput, *duration, wrk)
 	if err != nil {
