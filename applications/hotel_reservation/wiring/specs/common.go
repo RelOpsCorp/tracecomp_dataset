@@ -80,7 +80,7 @@ func apply_defaults(spec wiring.WiringSpec, allservices []string, frontend_servi
 	}
 
 	// Add frontend service
-	opentelemetry.Instrument(spec, frontend_service, trace_collector)
+	opentelemetry.InstrumentWithoutClientSpans(spec, frontend_service, trace_collector)
 	http.Deploy(spec, frontend_service)
 	proc_name := goproc.CreateProcess(spec, fmt.Sprintf("%s_process", frontend_service), frontend_service)
 	cntr_name := linuxcontainer.CreateContainer(spec, fmt.Sprintf("%s_container", frontend_service), proc_name)

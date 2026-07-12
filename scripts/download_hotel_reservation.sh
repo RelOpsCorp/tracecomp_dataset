@@ -2,8 +2,8 @@
 
 CONFIG=$1
 
-#OPS=("FrontEndServiceServer_SearchHandler" "FrontEndServiceServer_UserHandler" "FrontEndServiceServer_RecommendHandler" "FrontEndServiceServer_ReservationHandler")
-OPS=("FrontEndServiceServer_SearchHandler" )
+OPS=("FrontEndServiceServer_SearchHandler" "FrontEndServiceServer_UserHandler" "FrontEndServiceServer_RecommendHandler" "FrontEndServiceServer_ReservationHandler")
+#OPS=("FrontEndServiceServer_SearchHandler" )
 
 for op in ${OPS[*]}
 do

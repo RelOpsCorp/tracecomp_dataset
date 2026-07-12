@@ -1,6 +1,6 @@
 module github.com/RelOpsCorp/tracecomp_dataset/applications/hotel_reservation/workloadgen
 
-go 1.22.1
+go 1.26
 
 require (
 	github.com/blueprint-uservices/blueprint/examples/dsb_hotel/workflow v0.0.0-20260123095431-725863e3b8fa

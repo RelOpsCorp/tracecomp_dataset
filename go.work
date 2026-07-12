@@ -1,7 +1,7 @@
-go 1.22.1
+go 1.26
 
 use (
-    ./applications/hotel_reservation/wiring
-    ./applications/hotel_reservation/workloadgen
-    ./tracemodifier
+	./applications/hotel_reservation/wiring
+	./applications/hotel_reservation/workloadgen
+	./tracemodifier
 )

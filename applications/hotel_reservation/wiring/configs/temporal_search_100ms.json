@@ -1,0 +1,9 @@
+{
+    "targets": [
+        {
+            "name": "search_service",
+            "mtype": "delay",
+            "max_delay": 100
+        }
+    ]
+}

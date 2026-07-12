@@ -1,0 +1,9 @@
+{
+    "targets": [
+        {
+            "name": "geo_service",
+            "mtype": "prob_fail",
+            "prob_fail": 90
+        }
+    ]
+}
